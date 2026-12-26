@@ -2,6 +2,8 @@
 
 A userscript that makes Bandcamp album pages **compact and tracklist-first**.
 
+![Bandcamp Compact preview](preview.png)
+
 - Tracklist and credits sit right at the top, under the release title
 - Cover, player and buy options are grouped in one column
 - "supported by" supporters block, recommendations and the page footer are hidden
